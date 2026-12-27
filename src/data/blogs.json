@@ -1,0 +1,170 @@
+[
+  {
+    "id": "blog-001",
+    "slug": "how-to-build-a-home-you-love",
+    "title": "How to Build a Home You Love, One Thoughtful Find at a Time",
+    "excerpt": "A more personal home does not happen all at once. Start with useful pieces, a few meaningful details, and room for your style to grow.",
+    "category": "Home & Living",
+    "author": "The Northstar Edit",
+    "publishedAt": "2026-12-12",
+    "readTime": "5 min read",
+    "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1400&auto=format&fit=crop&q=88",
+    "featured": true,
+    "content": [
+      {
+        "heading": "Start with the way you live",
+        "paragraphs": [
+          "A home should support the everyday moments that happen inside it. Before buying something new, think about the routines you want to make easier: a calmer morning, a more welcoming entryway, or a comfortable place to unwind at the end of the day.",
+          "Choose pieces that solve a real need first. When an item is useful and fits your style, it is more likely to earn a lasting place in your space."
+        ]
+      },
+      {
+        "heading": "Mix function with personality",
+        "paragraphs": [
+          "A room feels considered when practical pieces sit alongside details that tell your story. Try combining clean-lined storage, warm lighting, tactile textiles, and a small number of objects you genuinely enjoy looking at.",
+          "You do not need to follow one strict aesthetic. A thoughtful mix of textures, shapes, and materials often feels more personal than a perfectly matched set."
+        ]
+      },
+      {
+        "heading": "Make space for the next good find",
+        "paragraphs": [
+          "Resist the urge to finish every room in one shopping trip. Live with your choices, notice what is missing, and add pieces over time. A home that evolves with you will usually feel more natural than one assembled all at once."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "blog-002",
+    "slug": "small-tech-upgrades-big-difference",
+    "title": "Small Tech Upgrades That Make Everyday Life Easier",
+    "excerpt": "You do not need a full smart home to enjoy better everyday tech. A few well-chosen upgrades can make daily routines smoother.",
+    "category": "Technology",
+    "author": "Jordan Lee",
+    "publishedAt": "2026-12-08",
+    "readTime": "4 min read",
+    "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=1200&auto=format&fit=crop&q=88",
+    "featured": false,
+    "content": [
+      {
+        "heading": "Solve a small, familiar frustration",
+        "paragraphs": [
+          "The best tech upgrade is often the one that removes a tiny annoyance you deal with every day. Think about tangled charging cables, a cluttered desk, poor lighting on video calls, or a speaker that never seems to be in the right place.",
+          "Start with one problem and look for a product that solves it without adding another complicated system to manage."
+        ]
+      },
+      {
+        "heading": "Check compatibility before you buy",
+        "paragraphs": [
+          "Look at device compatibility, connection types, dimensions, power requirements, and warranty details. A product with impressive features is not a good upgrade if it does not work with the devices you already own.",
+          "Read the product specifications carefully and keep your setup simple. Reliability matters more than a long list of features you may never use."
+        ]
+      },
+      {
+        "heading": "Choose useful over complicated",
+        "paragraphs": [
+          "A thoughtful tech setup should fit into your routine. Prioritize comfort, dependable performance, and easy setup instead of buying more technology just because it is new."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "blog-003",
+    "slug": "a-better-way-to-refresh-your-wardrobe",
+    "title": "A Better Way to Refresh Your Everyday Wardrobe",
+    "excerpt": "Build a wardrobe around pieces that work together, feel comfortable, and make getting dressed a little easier.",
+    "category": "Style & Apparel",
+    "author": "The Northstar Edit",
+    "publishedAt": "2026-12-02",
+    "readTime": "6 min read",
+    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1200&auto=format&fit=crop&q=88",
+    "featured": false,
+    "content": [
+      {
+        "heading": "Take stock before adding more",
+        "paragraphs": [
+          "Before refreshing your wardrobe, spend a few minutes noticing what you actually wear. Identify the pieces you reach for most, the fits you feel comfortable in, and the gaps that make getting dressed harder than it needs to be.",
+          "This simple check helps you avoid buying duplicates and focus on items that fit your real life."
+        ]
+      },
+      {
+        "heading": "Build around versatile essentials",
+        "paragraphs": [
+          "Choose colors, shapes, and materials that work across more than one outfit. A comfortable layer, an everyday shirt, or a reliable pair of shoes can become more useful than a trend-led piece with only one possible pairing.",
+          "Versatility does not have to mean boring. Small details, texture, and accessories can bring personality to simple combinations."
+        ]
+      },
+      {
+        "heading": "Pay attention to care and fit",
+        "paragraphs": [
+          "Check fabric details and care instructions before purchasing. Clothes that are comfortable and straightforward to maintain are more likely to become regular favorites. Fit is personal, so use each brand's size guide rather than relying on a size label alone."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "blog-004",
+    "slug": "thoughtful-gifting-without-the-guesswork",
+    "title": "Thoughtful Gifting Without the Guesswork",
+    "excerpt": "The most memorable gifts show that you paid attention. Here is a simple way to choose something useful and personal.",
+    "category": "Gift Guides",
+    "author": "Casey Morgan",
+    "publishedAt": "2026-11-24",
+    "readTime": "4 min read",
+    "image": "https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=1200&auto=format&fit=crop&q=88",
+    "featured": false,
+    "content": [
+      {
+        "heading": "Think about the person, not the occasion",
+        "paragraphs": [
+          "Start with what the recipient enjoys, uses, or has mentioned recently. A gift connected to a hobby, a daily ritual, or a small problem they want to solve can feel more personal than something chosen only because it is popular."
+        ]
+      },
+      {
+        "heading": "Useful can still feel special",
+        "paragraphs": [
+          "Everyday objects can make excellent gifts when the quality, design, or details feel considered. Look for something they might not buy for themselves but would genuinely enjoy using.",
+          "When in doubt, choose flexibility: a practical accessory, a home detail, or a gift card from a brand they already like."
+        ]
+      },
+      {
+        "heading": "Keep the presentation simple",
+        "paragraphs": [
+          "A short handwritten note explaining why you chose the gift can make even a simple item feel meaningful. Thoughtfulness is usually found in the detail, not the size of the package."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "blog-005",
+    "slug": "meet-the-brands-behind-the-good-finds",
+    "title": "Meet the Brands Behind the Good Finds",
+    "excerpt": "A marketplace is more interesting when you know the people and ideas behind the products. Here is what we look for in the brands we feature.",
+    "category": "Brand Stories",
+    "author": "The Northstar Team",
+    "publishedAt": "2026-11-16",
+    "readTime": "5 min read",
+    "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200&auto=format&fit=crop&q=88",
+    "featured": false,
+    "content": [
+      {
+        "heading": "Different points of view belong together",
+        "paragraphs": [
+          "Great finds can come from very different places. One brand might focus on practical technology, another on everyday apparel, and another on objects that make a home feel more personal.",
+          "Bringing different categories together gives shoppers more room to explore while making it easier to discover brands they may not have found on their own."
+        ]
+      },
+      {
+        "heading": "We look for useful details and clear information",
+        "paragraphs": [
+          "A good product story starts with clear descriptions, helpful specifications, and honest information about materials, sizing, care, and use. We want shoppers to understand what they are choosing before they add it to their cart."
+        ]
+      },
+      {
+        "heading": "Discovery is part of the experience",
+        "paragraphs": [
+          "Our brand collection is designed to keep growing. Explore the Brands page to learn more about the names currently featured, and check back as more collections are added."
+        ]
+      }
+    ]
+  }
+]
