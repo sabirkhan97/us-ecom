@@ -23,8 +23,8 @@ export default function Header() {
       <div className="header-inner">
         <button className="icon-button mobile-menu-button" aria-label="Open navigation" onClick={() => setMobileOpen(!mobileOpen)}>{mobileOpen ? <X /> : <Menu />}</button>
         <Link to="/" className="brand-lockup brand-header-logo" aria-label="Moxlino home">
-          <img className="brand-logo-img brand-logo-light" src="public/images/moxlino-logo.png" alt="Moxlino" width="160" height="48" />
-          <img className="brand-logo-img brand-logo-dark" src="public/images/moxlino-logo-dark.png" alt="Moxlino" width="160" height="48" />
+          <img className="brand-logo-img brand-logo-light" src="/images/moxlino-logo.png" alt="Moxlino" width="160" height="48" />
+          <img className="brand-logo-img brand-logo-dark" src="/images/moxlino-logo-dark.png" alt="Moxlino" width="160" height="48" />
         </Link>
         <nav className="desktop-nav" aria-label="Main navigation">
           <NavLink to="/shop" className={navClass}>Shop all</NavLink>
