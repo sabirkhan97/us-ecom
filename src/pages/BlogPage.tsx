@@ -141,14 +141,14 @@ export function BlogPage() {
     return matchesCategory && searchText.includes(search.toLowerCase().trim()) && post.id !== featured?.id;
   }), [activeCategory, search, featured]);
 
-  useEffect(() => { document.title = 'The Northstar Journal | Northstar Market'; }, []);
+  useEffect(() => { document.title = 'The Moxlino Journal | Moxlino Marketplace'; }, []);
 
   return <>
     <BlogStyles />
     <main className="page-container inner-page blog-page">
       <div className="blog-breadcrumb"><Link to="/">Home</Link><ChevronRight size={13} /><span>Journal</span></div>
       <section className="blog-intro">
-        <div><span className="eyebrow">THE NORTHSTAR JOURNAL</span><h1>Good finds.<br /><em>Good reads.</em></h1><p>Ideas, inspiration, brand stories, and thoughtful guides for the things you bring into your everyday.</p></div>
+        <div><span className="eyebrow">THE MOXLINO JOURNAL</span><h1>Good finds.<br /><em>Good reads.</em></h1><p>Ideas, inspiration, brand stories, and thoughtful guides for the things you bring into your everyday.</p></div>
         <div className="blog-intro-mark" aria-hidden="true">✳</div>
       </section>
 
@@ -197,8 +197,8 @@ export function BlogPostPage() {
   const fallbackRelated = post && relatedPosts.length === 0 ? posts.filter((item) => item.slug !== post.slug).slice(0, 3) : relatedPosts;
 
   useEffect(() => {
-    document.title = post ? `${post.title} | Northstar Market` : 'Story not found | Northstar Market';
-    return () => { document.title = 'Northstar Market'; };
+    document.title = post ? `${post.title} | Moxlino Marketplace` : 'Story not found | Moxlino Marketplace';
+    return () => { document.title = 'Moxlino Marketplace'; };
   }, [post]);
 
   if (!post) {
@@ -224,7 +224,7 @@ export function BlogPostPage() {
             {section.paragraphs.map((paragraph, paragraphIndex) => <p key={`${post.id}-${index}-${paragraphIndex}`}>{paragraph}</p>)}
           </section>)}
           <blockquote className="blog-article-callout">“Good finds make everyday moments feel a little more considered.”</blockquote>
-          <Link to="/shop" className="text-link">Explore Northstar Market <ArrowUpRight size={16} /></Link>
+          <Link to="/shop" className="text-link">Explore Moxlino Marketplace <ArrowUpRight size={16} /></Link>
         </div>
       </article>
 

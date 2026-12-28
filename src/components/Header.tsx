@@ -22,16 +22,17 @@ export default function Header() {
     <header className="site-header">
       <div className="header-inner">
         <button className="icon-button mobile-menu-button" aria-label="Open navigation" onClick={() => setMobileOpen(!mobileOpen)}>{mobileOpen ? <X /> : <Menu />}</button>
-        <Link to="/" className="brand-lockup" aria-label="Northstar Market home"><span className="brand-mark">N<span>✳</span></span><span className="brand-name">northstar<span>market</span></span></Link>
+        <Link to="/" className="brand-lockup brand-header-logo" aria-label="Moxlino home">
+          <img className="brand-logo-img brand-logo-light" src="public/images/moxlino-logo.png" alt="Moxlino" width="160" height="48" />
+          <img className="brand-logo-img brand-logo-dark" src="public/images/moxlino-logo-dark.png" alt="Moxlino" width="160" height="48" />
+        </Link>
         <nav className="desktop-nav" aria-label="Main navigation">
           <NavLink to="/shop" className={navClass}>Shop all</NavLink>
           <NavLink to="/shop?category=Home" className="nav-link">Home</NavLink>
           <NavLink to="/shop?category=Tech" className="nav-link">Tech</NavLink>
           <NavLink to="/shop?category=Apparel" className="nav-link">Apparel</NavLink>
           <NavLink to="/brands" className={navClass}>Brands</NavLink>
-          <NavLink to="/blogs" className={navClass}>
-            Blogs
-          </NavLink>
+          <NavLink to="/blogs" className={navClass}>Journal</NavLink>
         </nav>
         <div className="header-actions">
           <button className="icon-button" aria-label="Search products" onClick={() => setSearchOpen(!searchOpen)}><Search size={19} /></button>
@@ -44,6 +45,7 @@ export default function Header() {
       {mobileOpen && <div className="mobile-nav">
         <NavLink to="/shop" onClick={() => setMobileOpen(false)}>Shop all <ArrowUpRight size={16} /></NavLink>
         <NavLink to="/brands" onClick={() => setMobileOpen(false)}>Brands <ArrowUpRight size={16} /></NavLink>
+        <NavLink to="/blogs" onClick={() => setMobileOpen(false)}>Journal <ArrowUpRight size={16} /></NavLink>
         <NavLink to="/shop?category=Home" onClick={() => setMobileOpen(false)}>Home & living <ArrowUpRight size={16} /></NavLink>
         <NavLink to="/shop?category=Tech" onClick={() => setMobileOpen(false)}>Tech <ArrowUpRight size={16} /></NavLink>
         <NavLink to="/shop?category=Apparel" onClick={() => setMobileOpen(false)}>Apparel <ArrowUpRight size={16} /></NavLink>

@@ -66,10 +66,12 @@ h1 em, h2 em, p em { font-family: Georgia, serif; font-weight: 400; }
 .site-header { position: sticky; top: 0; z-index: 30; background: color-mix(in srgb, var(--bg) 94%, transparent); border-bottom: 1px solid var(--line); backdrop-filter: blur(18px); }
 .header-inner { height: 76px; max-width: 1440px; padding: 0 42px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
 .brand-lockup { display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; }
-.brand-mark { height: 32px; width: 32px; display: grid; place-items: center; position: relative; border-radius: 50%; background: var(--text); color: var(--bg); font-family: 'Manrope', sans-serif; font-size: 19px; font-weight: 800; }
-.brand-mark span { position: absolute; font-size: 10px; color: #d7f06a; top: -3px; right: -5px; }
-.brand-name { font-family: 'Manrope', sans-serif; font-size: 16px; line-height: .95; font-weight: 800; letter-spacing: -.065em; }
-.brand-name span { display: block; margin-top: 4px; font-family: 'DM Sans', sans-serif; font-size: 8px; letter-spacing: .29em; text-transform: uppercase; font-weight: 600; color: var(--muted); }
+.brand-logo-img { display: block; width: 158px; height: auto; max-height: 50px; object-fit: contain; }
+.brand-logo-dark { display: none; }
+:root[data-theme='dark'] .brand-logo-light { display: none; }
+:root[data-theme='dark'] .brand-logo-dark { display: block; }
+.brand-header-logo { min-width: 158px; }
+.footer-logo .brand-logo-img { width: 185px; max-height: 58px; }
 .desktop-nav { display: flex; align-items: center; justify-content: center; gap: clamp(18px, 3vw, 42px); flex: 1; }
 .nav-link { position: relative; padding: 8px 0; font-size: 11px; font-weight: 600; color: var(--muted); transition: color .2s; }
 .nav-link:hover, .nav-link.active { color: var(--text); }
@@ -149,7 +151,6 @@ h1 em, h2 em, p em { font-family: Georgia, serif; font-weight: 400; }
 /* Footer */
 .site-footer { padding: 65px max(42px, calc((100vw - 1196px) / 2)) 25px; background: #20231f; color: #f2f3eb; }
 .footer-top { display: grid; grid-template-columns: 1.2fr .7fr .8fr 1.35fr; gap: 60px; padding-bottom: 58px; }
-.footer-logo .brand-mark { background: #f2f3eb; color: #20231f; }.footer-logo .brand-mark span { color: #8ea84a; }.footer-logo .brand-name span { color: #a8ad9f; }
 .footer-brand-block p { margin: 21px 0; color: #a8ad9f; font-size: 12px; line-height: 1.7; }.socials { display: flex; gap: 9px; }.socials a { width: 30px; height: 30px; display: grid; place-items: center; border: 1px solid #444940; border-radius: 50%; color: #dce0d2; }.socials a:hover { background: #3a4035; }
 .footer-column { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }.footer-column h4 { margin: 5px 0 7px; font-size: 11px; }.footer-column a { color: #a8ad9f; font-size: 10px; }.footer-column a:hover { color: white; }
 .footer-newsletter .eyebrow { color: #aeb5a3; }.footer-newsletter h3 { margin: 13px 0 8px; font-size: 29px; line-height: 1.04; font-weight: 600; }.footer-newsletter p { margin-bottom: 17px; color: #a8ad9f; font-size: 10px; }.footer-newsletter form { display: flex; align-items: center; border-bottom: 1px solid #68705f; }.footer-newsletter form svg { color: #9ca58d; }.footer-newsletter input { flex: 1; min-width: 0; padding: 12px 8px; border: 0; outline: 0; color: white; background: transparent; font-size: 10px; }.footer-newsletter button { width: 34px; height: 34px; display: grid; place-items: center; border: 0; background: #d8ed9b; color: #28321b; cursor: pointer; }.footer-newsletter small { display: block; margin-top: 10px; color: #899183; font-size: 8px; line-height: 1.6; }
@@ -198,7 +199,7 @@ h1 em, h2 em, p em { font-family: Georgia, serif; font-weight: 400; }
   .manifesto-band { padding: 50px 30px; }.newsletter-strip { padding: 32px; }
 }
 @media (max-width: 560px) {
-  .page-container { padding-left: 18px; padding-right: 18px; }.section-space { padding-top: 60px; padding-bottom: 60px; }.announcement { min-height: 31px; font-size: 8px; gap: 6px; padding: 6px 10px; }.header-inner { padding: 0 15px; gap: 8px; }.brand-mark { width: 29px; height: 29px; }.brand-name { font-size: 14px; }.header-actions { gap: 0; }.header-actions .icon-button { width: 31px; height: 31px; }.cart-link { min-width: 66px; height: 34px; gap: 5px; padding: 0 7px; }.cart-link span { display: none; }.search-drawer { padding: 12px 16px; }.search-form { gap: 8px; }.search-form input { font-size: 11px; }.search-form button[type='submit'] { padding: 9px 12px; }
+  .page-container { padding-left: 18px; padding-right: 18px; }.section-space { padding-top: 60px; padding-bottom: 60px; }.announcement { min-height: 31px; font-size: 8px; gap: 6px; padding: 6px 10px; }.header-inner { padding: 0 15px; gap: 8px; }.brand-logo-img { width: 128px; max-height: 40px; }.brand-header-logo { min-width: 128px; }.header-actions { gap: 0; }.header-actions .icon-button { width: 31px; height: 31px; }.cart-link { min-width: 66px; height: 34px; gap: 5px; padding: 0 7px; }.cart-link span { display: none; }.search-drawer { padding: 12px 16px; }.search-form { gap: 8px; }.search-form input { font-size: 11px; }.search-form button[type='submit'] { padding: 9px 12px; }
   .hero-section { padding-top: 39px; gap: 30px; }.hero-copy h1 { font-size: 58px; }.hero-copy > p { font-size: 12px; }.hero-buttons { gap: 17px; }.hero-buttons .button { min-height: 48px; padding: 0 15px; font-size: 10px; }.hero-buttons .text-link { font-size: 10px; }.hero-proof { margin-top: 30px; }.hero-art { min-height: 330px; padding: 0 0 30px 25px; }.hero-image-main { height: 310px; }.hero-image-small { width: 38%; height: 120px; border-width: 6px; }.hero-stamp { width: 70px; height: 70px; right: -4px; top: 22px; font-size: 8px; }.hero-note { right: 0; bottom: 39px; padding: 8px 10px; gap: 8px; }.hero-note strong { font-size: 8px; }.hero-note span { font-size: 7px; }
   .trust-row { grid-template-columns: 1fr 1fr; gap: 17px 7px; padding-top: 19px; padding-bottom: 19px; }.trust-row > div { padding-left: 0; gap: 8px; }.trust-row svg { width: 16px; }.trust-row strong { font-size: 9px; }.trust-row small { font-size: 8px; }
   .section-heading { align-items: flex-start; flex-direction: column; gap: 15px; margin-bottom: 26px; }.section-heading h2 { font-size: 39px; }.section-heading .text-link { font-size: 10px; }.category-grid { gap: 9px; }.category-tile { height: 205px; }.category-tile > div { left: 13px; right: 12px; bottom: 14px; }.category-tile h3 { font-size: 19px; }.category-tile span { font-size: 8px; }.category-tile b { width: 27px; height: 27px; }

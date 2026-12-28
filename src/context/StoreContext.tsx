@@ -23,10 +23,10 @@ type StoreContextType = {
 
 const StoreContext = createContext<StoreContextType | null>(null);
 const STORAGE = {
-  cart: 'northstar_cart_v1',
-  wishlist: 'northstar_wishlist_v1',
-  theme: 'northstar_theme_v1',
-  orders: 'northstar_orders_v1',
+  cart: 'moxlino_cart_v1',
+  wishlist: 'moxlino_wishlist_v1',
+  theme: 'moxlino_theme_v1',
+  orders: 'moxlino_orders_v1',
 };
 
 function getInitialTheme(): Theme {
@@ -65,7 +65,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const toggleWishlist = useCallback((id: string) => setWishlist((current) => current.includes(id) ? current.filter((item) => item !== id) : [...current, id]), []);
   const setTheme = useCallback((next: Theme) => setThemeState(next), []);
   const placeOrder = useCallback((customer: CustomerInfo) => {
-    const id = `NS-${Math.random().toString(36).slice(2, 8).toUpperCase()}`;
+    const id = `MX-${Math.random().toString(36).slice(2, 8).toUpperCase()}`;
     const items = readStorage<CartLine[]>(STORAGE.cart, []);
     const orderSubtotal = items.reduce((sum, line) => {
       const product = products.find((item) => item.id === line.productId);
@@ -75,7 +75,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     const total = orderSubtotal + shipping + orderSubtotal * 0.08;
     const orders = readStorage<SavedOrder[]>(STORAGE.orders, []);
     writeStorage(STORAGE.orders, [{ id, createdAt: new Date().toISOString(), customer, items, total, status: 'Placed' }, ...orders]);
-    writeStorage('northstar_customer_v1', customer);
+    writeStorage('moxlino_customer_v1', customer);
     setCart([]);
     return id;
   }, [products]);

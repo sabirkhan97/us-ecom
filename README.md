@@ -1,4 +1,4 @@
-# Northstar Market — US multi-brand ecommerce starter
+# Moxlino Market — US multi-brand ecommerce starter
 
 A responsive React + TypeScript marketplace storefront designed for a US audience. It ships with a local JSON catalog, product discovery, brand pages, wishlist, cart, cash-on-delivery demo checkout, policy pages, and automatic light/dark theme selection.
 
@@ -31,11 +31,11 @@ Product images currently use Unsplash image URLs. Replace these with your own pr
 
 The demo stores the following in this browser's `localStorage`:
 
-- `northstar_cart_v1` — cart product IDs and quantities.
-- `northstar_wishlist_v1` — saved product IDs.
-- `northstar_theme_v1` — user's explicit light/dark theme selection. On first visit, the device's preferred color scheme is used.
-- `northstar_customer_v1` — checkout contact and delivery details to prefill the next checkout.
-- `northstar_orders_v1` — demo orders placed in this browser.
+- `Moxlino_cart_v1` — cart product IDs and quantities.
+- `Moxlino_wishlist_v1` — saved product IDs.
+- `Moxlino_theme_v1` — user's explicit light/dark theme selection. On first visit, the device's preferred color scheme is used.
+- `Moxlino_customer_v1` — checkout contact and delivery details to prefill the next checkout.
+- `Moxlino_orders_v1` — demo orders placed in this browser.
 
 This starter does not store card numbers or other payment credentials. Browser local storage is not a secure customer database; it is readable by scripts running on the same origin and can be cleared by the customer. For a production storefront, avoid storing sensitive personal/payment information in local storage and connect secure backend services.
 
